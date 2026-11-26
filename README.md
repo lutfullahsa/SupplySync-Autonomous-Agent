@@ -53,8 +53,8 @@ Unlike naive prototype matchers that fail in real-world ERP environments, Supply
 
 ```bash
 # 1. Clone & activate virtual environment
-git clone https://github.com
-cd p8-SupplySync-Autonomous-Agent
+git clone https://github.com/lutfullahsa/SupplySync-Autonomous-Agent.git
+cd SupplySync-Autonomous-Agent
 python -m venv .venv
 .\.venv\Scripts\activate
 
